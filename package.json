@@ -1,0 +1,18 @@
+{
+  "name": "quiz-creator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@firebase/app": "^0.16.7",
+    "@firebase/database": "^1.1.6",
+    "firebase": "^13.4.0",
+    "next": "^16.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}
